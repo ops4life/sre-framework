@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.19.4](https://github.com/ops4life/sre-framework/compare/v1.19.3...v1.19.4) (2026-12-22)
+
+
+### Bug Fixes
+
+* **website:** override parse5 and semver to patched versions ([#55](https://github.com/ops4life/sre-framework/issues/55)) ([c56b86b](https://github.com/ops4life/sre-framework/commit/c56b86bfb209b8529db1761ffa4fb90bf1776aed))
+
 ## [1.19.3](https://github.com/ops4life/sre-framework/compare/v1.19.2...v1.19.3) (2026-12-22)
 
 
