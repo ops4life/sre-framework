@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.19.3](https://github.com/ops4life/sre-framework/compare/v1.19.2...v1.19.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **website:** override websocket-driver, ws and css-what to patched versions ([#54](https://github.com/ops4life/sre-framework/issues/54)) ([929600d](https://github.com/ops4life/sre-framework/commit/929600d156cf88db0dfca70b07ea180d521e69e5))
+
 ## [1.19.2](https://github.com/ops4life/sre-framework/compare/v1.19.1...v1.19.2) (2026-11-12)
 
 
