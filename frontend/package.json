@@ -11,20 +11,20 @@
     "test:coverage": "vitest run --coverage --passWithNoTests"
   },
   "dependencies": {
-    "@sentry/react": "^10.78.0",
+    "@sentry/react": "^10.78.2",
     "motion": "^12.43.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@sentry/vite-plugin": "^11.27.0",
+    "@sentry/vite-plugin": "^11.28.0",
     "@types/node": "^26.6.12",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "@vitest/coverage-v8": "^4.1.11",
     "typescript": "~6.0.2",
-    "vite": "^8.4.2",
+    "vite": "^8.4.4",
     "vitest": "^4.1.11"
   },
   "pnpm": {
